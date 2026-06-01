@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "2026-06-01t00-00-00z_clip_vg_relation_smoke",
+  "created_at": "2026-06-01T00:00:00Z",
+  "benchmark": {
+    "benchmark_id": "vg_relation",
+    "version": "example-fixture",
+    "dataset_split": "test_smoke",
+    "sample_count": 2
+  },
+  "model": {
+    "model_id": "clip_resnet50",
+    "model_version": "example-fixture",
+    "adapter_id": "clip-local"
+  },
+  "execution": {
+    "mode": "fake_provider",
+    "seed": 42,
+    "device": "cpu",
+    "batch_size": 2,
+    "decoding": {
+      "temperature": 0,
+      "top_p": 1
+    }
+  },
+  "artifacts": {
+    "config": "config.yaml",
+    "scores": "scores.csv",
+    "predictions": "predictions.csv",
+    "logs": "logs.txt",
+    "risk_findings": "risk_findings.json",
+    "report": "report.md"
+  },
+  "integrity": {
+    "config_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "hashes": {
+      "config": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "scores": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "predictions": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "scorer": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  },
+  "provenance": {
+    "unibench_version": "example-fixture",
+    "git_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "risk_status": "valid_with_caveats",
+    "source_snapshot": "examples/snapshots/vg_relation_smoke.json"
+  }
+}
+

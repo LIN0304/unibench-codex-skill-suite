@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniBench Report"
+  short_description: "Write decision-grade eval reports"
+  default_prompt: "Use $unibench-report to turn UniBench artifacts into a decision-grade report."

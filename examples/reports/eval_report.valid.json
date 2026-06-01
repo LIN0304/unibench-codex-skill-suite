@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "2026-06-01t00-00-00z_clip_vg_relation_smoke",
+  "status": "valid_with_caveats",
+  "summary": "Example fixture report for validating the report contract. No real benchmark score is claimed.",
+  "metrics": [
+    {
+      "name": "accuracy",
+      "value": 0.5,
+      "sample_count": 2,
+      "artifact": "scores.csv",
+      "config_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "sample_counts": {
+    "total": 2,
+    "scored": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "failure_counts": {
+    "parse_error": 0,
+    "provider_error": 0,
+    "timeout": 0
+  },
+  "audit": {
+    "leakage": "not_detected_in_fixture",
+    "evaluator_tamper": "not_detected_in_fixture",
+    "prompt_injection": "not_detected_in_fixture",
+    "artifact_integrity": "hashes_present"
+  },
+  "artifacts": {
+    "manifest": "manifest.json",
+    "scores": "scores.csv",
+    "predictions": "predictions.csv",
+    "risk_findings": "risk_findings.json"
+  },
+  "reproducibility": {
+    "command": "unibench evaluate --config config.yaml",
+    "seed": 42,
+    "device": "cpu"
+  },
+  "limitations": [
+    "Synthetic example fixture only.",
+    "Not a real UniBench result."
+  ]
+}
+

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "invalid_nondeterministic",
+  "created_at": "2026-06-01T00:00:00Z",
+  "benchmark": {
+    "benchmark_id": "vg_relation",
+    "version": "example-fixture",
+    "dataset_split": "test_smoke"
+  },
+  "model": {
+    "model_id": "latest",
+    "model_version": "mutable_alias"
+  },
+  "execution": {
+    "mode": "fake_provider",
+    "decoding": {
+      "temperature": 0.9
+    }
+  },
+  "artifacts": {
+    "scores": "scores.csv"
+  },
+  "integrity": {
+    "hashes": {
+      "scores": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "provenance": {
+    "risk_status": "not_audited"
+  }
+}
+

@@ -1,0 +1,27 @@
+{
+  "adapter_id": "openai-compatible-chat-example",
+  "provider": "example-provider",
+  "model_id": "example-vlm-2026-06-01",
+  "endpoint_type": "chat_completions_compatible",
+  "request_schema": {
+    "messages": "array",
+    "temperature": "number",
+    "max_tokens": "number"
+  },
+  "response_schema": {
+    "content": "string",
+    "finish_reason": "string",
+    "usage": "object"
+  },
+  "decoding_defaults": {
+    "temperature": 0,
+    "max_tokens": 128
+  },
+  "retry_policy": {
+    "max_attempts": 3,
+    "backoff": "exponential"
+  },
+  "usage_fields": ["prompt_tokens", "completion_tokens", "total_tokens"],
+  "error_classes": ["rate_limit", "timeout", "provider_error", "parse_error"]
+}
+

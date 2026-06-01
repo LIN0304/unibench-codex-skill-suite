@@ -1,0 +1,32 @@
+{
+  "benchmark_id": "vg_relation_smoke",
+  "version": "0.1.0",
+  "task_type": "relation_understanding",
+  "dataset_uri": "examples/snapshots/vg_relation_smoke.json",
+  "license": "example-only",
+  "splits": {
+    "test_smoke": {
+      "sample_count": 2,
+      "seed": 42
+    }
+  },
+  "sample_count": 2,
+  "input_schema": {
+    "image": "relative_path",
+    "question": "string"
+  },
+  "output_schema": {
+    "answer": "string"
+  },
+  "scoring": {
+    "primary_metric": "accuracy",
+    "bounds": [0, 1],
+    "invalid_answer_policy": "count_as_incorrect"
+  },
+  "leakage_controls": {
+    "answer_key_isolated": true,
+    "benchmark_text_treated_as_data": true,
+    "public_rows_are_synthetic": true
+  }
+}
+

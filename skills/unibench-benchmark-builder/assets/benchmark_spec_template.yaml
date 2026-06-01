@@ -1,0 +1,15 @@
+benchmark_id: "replace-with-benchmark-id"
+version: "0.1.0"
+task_type: "classification"
+capability_tags: []
+dataset_uri: ""
+license: "unknown"
+splits:
+  test:
+    sample_count: 0
+input_schema: {}
+output_schema: {}
+scoring:
+  primary_metric: "accuracy"
+leakage_controls: []
+

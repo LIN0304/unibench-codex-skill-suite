@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "invalid_absolute_path",
+  "created_at": "2026-06-01T00:00:00Z",
+  "benchmark": {
+    "benchmark_id": "vg_relation",
+    "version": "example-fixture",
+    "dataset_split": "test_smoke"
+  },
+  "model": {
+    "model_id": "clip_resnet50",
+    "model_version": "example-fixture"
+  },
+  "execution": {
+    "mode": "fake_provider",
+    "seed": 42
+  },
+  "artifacts": {
+    "scores": "/absolute/local/scores.csv"
+  },
+  "integrity": {
+    "hashes": {
+      "scores": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "provenance": {
+    "risk_status": "not_audited"
+  }
+}
+

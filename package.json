@@ -1,0 +1,60 @@
+{
+  "name": "unibench-codex-skill-suite",
+  "version": "0.1.0",
+  "description": "Codex skills for reproducible, auditable UniBench VLM evaluation workflows.",
+  "license": "Apache-2.0",
+  "author": "Ray Lin",
+  "type": "commonjs",
+  "bin": {
+    "unibench-codex-skill-suite": "scripts/install.js"
+  },
+  "scripts": {
+    "test": "node scripts/validate-skill-layout.js && node scripts/validate-examples.js && node scripts/smoke-test-install.js --skills-dir /tmp/unibench-skills-suite-smoke",
+    "validate": "node scripts/validate-skill-layout.js",
+    "smoke:install": "node scripts/smoke-test-install.js --skills-dir /tmp/unibench-skills-suite-smoke",
+    "pack:dry-run": "npm pack --dry-run",
+    "publish:dry-run": "npm publish --dry-run"
+  },
+  "files": [
+    "skills/**",
+    "scripts/install.js",
+    "scripts/validate-skill-layout.js",
+    "scripts/validate-examples.js",
+    "scripts/smoke-test-install.js",
+    "README.md",
+    "LICENSE",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "ROADMAP.md",
+    "docs/**",
+    "examples/**",
+    "tests/**"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "unibench",
+    "vlm",
+    "vision-language-models",
+    "benchmark",
+    "evaluation",
+    "mlops",
+    "security",
+    "reproducibility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LIN0304/unibench-codex-skill-suite.git"
+  },
+  "homepage": "https://github.com/LIN0304/unibench-codex-skill-suite#readme",
+  "bugs": {
+    "url": "https://github.com/LIN0304/unibench-codex-skill-suite/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

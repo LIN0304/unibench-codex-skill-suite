@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniBench Auditor"
+  short_description: "Audit benchmark integrity risks"
+  default_prompt: "Use $unibench-auditor to audit a UniBench evaluation for leakage and tampering risks."

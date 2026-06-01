@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniBench Model Adapter"
+  short_description: "Design UniBench model adapters"
+  default_prompt: "Use $unibench-model-adapter to add a new model adapter to UniBench."

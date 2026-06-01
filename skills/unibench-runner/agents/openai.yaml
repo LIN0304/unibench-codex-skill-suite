@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniBench Runner"
+  short_description: "Run reproducible UniBench evals"
+  default_prompt: "Use $unibench-runner to prepare and validate a UniBench evaluation run."

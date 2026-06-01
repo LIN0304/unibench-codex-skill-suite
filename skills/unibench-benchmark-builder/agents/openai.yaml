@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniBench Benchmark Builder"
+  short_description: "Specify robust UniBench benchmarks"
+  default_prompt: "Use $unibench-benchmark-builder to design a UniBench benchmark addition."

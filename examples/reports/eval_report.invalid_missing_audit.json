@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "invalid_missing_audit",
+  "status": "invalid",
+  "summary": "Invalid fixture: audit block is intentionally missing.",
+  "metrics": [],
+  "sample_counts": {
+    "total": 0,
+    "scored": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "failure_counts": {},
+  "artifacts": {},
+  "reproducibility": {},
+  "limitations": ["Missing audit block."]
+}
+

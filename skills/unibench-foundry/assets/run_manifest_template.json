@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "replace-with-lowercase-run-id",
+  "created_at": "2026-06-01T00:00:00Z",
+  "status": "planned",
+  "risk_status": "not_audited",
+  "artifact_paths": {}
+}
+

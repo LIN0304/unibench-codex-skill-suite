@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniBench Foundry"
+  short_description: "Route auditable UniBench workflows"
+  default_prompt: "Use $unibench-foundry to plan a reproducible UniBench evaluation."
